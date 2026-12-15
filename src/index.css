@@ -1,0 +1,19 @@
+@import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@400..900&family=JetBrains+Mono:ital,wght@0,100..800;1,100..800&family=Space+Grotesk:wght@300..700&family=Unbounded:wght@200..900&display=swap');
+@import "tailwindcss";
+
+@theme {
+    --color-hero-bg: #080D0A;
+    --color-bg-first: #D7D9CE;
+    --color-bg-second: #D1C7A8;
+
+    --color-royal-green:  #233D30;
+    --color-royal-gold: #C5A059;
+
+    --color-text-first: #19271C;
+    --color-text-second: #E4E3D9;
+
+    --font-hero: "cinzel", sans-serif;
+    --font-body: "unbounded", sans-serif;
+    --font-sub-sp: "space grotesk", sans-serif;
+    --font-sub: "jetbrains mono", sans-serif;
+}
