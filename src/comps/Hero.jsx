@@ -93,7 +93,7 @@ export function Hero() {
                         <h1>One planet. One ruler. Zero excuses.</h1>
                     </span>
 
-                    <span className="absolute bottom-4 left-1/2 -translate-x-1/2 md:bottom-18 md:right-0 md:translate-x-0 flex flex-col gap-2 items-center text-center font-hero font-bold tracking-wider text-5xl md:text-7xl text-text-second">
+                    <span className="absolute bottom-8 xl:bottom-4 left-1/2 -translate-x-1/2 md:bottom-18 md:right-0 md:translate-x-0 flex flex-col gap-2 items-center text-center font-hero font-bold tracking-wider text-5xl md:text-7xl text-text-second">
                         <h1>MAKE EARTH</h1>
                         <h1>DOOM AGAIN.</h1>
                     </span>
