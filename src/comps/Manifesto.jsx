@@ -35,7 +35,7 @@ export function Manifesto() {
             className="min-h-screen w-full relative overflow-hidden"
         >
             <div className="h-screen w-full relative flex items-center justify-center bg-bg-first">
-                <span className="font-body text-7xl flex flex-col gap-4 tracking-wide items-center justify-center">
+                <span className="font-body text-4xl xl:text-7xl flex flex-col gap-4 tracking-wide items-center justify-center">
                     <h1 className="slide-up">A BETTER WORLD.</h1>
                     <h1 className="slide-up">BY FORCE, IF NECESSARY.</h1>
                 </span>
