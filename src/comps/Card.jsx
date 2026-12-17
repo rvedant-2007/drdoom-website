@@ -53,7 +53,7 @@ export function Card(props) {
             style={{ backgroundImage: `url(/img/${props.img})` }}
             className="xl:bg-contain bg-cover bg-center h-screen w-full relative"
         >
-            <div className="flex flex-col items-center absolute bottom-6 left-1/2 -translate-x-1/2 text-base text-text-second text-shadow-text-first">
+            <div className="flex flex-col items-center text-center absolute bottom-6 left-1/2 -translate-x-1/2 text-base text-text-second text-shadow-text-first">
                 <h1 className="slide-up-text font-sub-sp">{props.heading}</h1>
                 <h1 className="slide-up-text font-body font-bold">
                     {props.title}
