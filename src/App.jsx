@@ -1,6 +1,7 @@
 import { Hero } from "./comps/Hero";
 import { Manifesto } from "./comps/Manifesto";
 import { Latveria } from "./comps/Latveria";
+import { Footer } from "./comps/Footer";
 
 function App() {
     return (
@@ -8,6 +9,7 @@ function App() {
             <Hero />
             <Manifesto />
             <Latveria />
+            <Footer />
         </main>
     );
 }
