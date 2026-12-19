@@ -8,6 +8,7 @@ export function Latveria() {
             <img
                 className="dv-art"
                 loading="lazy"
+                decoding="async"
                 src="/img/latveria.png"
                 alt="Latveria"
             />

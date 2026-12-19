@@ -9,7 +9,7 @@ export function Card({ img, heading, title, body, flip = false }) {
             className={`dv dv-split dv-policy ${flip ? "dv-flip" : ""}`}
         >
             <figure>
-                <img loading="lazy" src={`/img/${img}`} alt="" />
+                <img loading="lazy" decoding="async" src={`/img/${img}`} alt="" />
             </figure>
             <div className="dv-copy">
                 <p data-line className="dv-label">

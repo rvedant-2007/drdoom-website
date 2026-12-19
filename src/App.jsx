@@ -5,7 +5,7 @@ import { Footer } from "./comps/Footer";
 
 function App() {
     return (
-        <main className="min-h-screen w-full">
+        <main className="min-h-svh w-full">
             <Hero />
             <Manifesto />
             <Latveria />

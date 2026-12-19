@@ -116,6 +116,7 @@ export function Hero() {
                         placeItems: "center",
                         background: "#030b09",
                         color: "#dfbf83",
+                        touchAction: "none",
                     }}
                 >
                     <div
@@ -123,6 +124,7 @@ export function Hero() {
                         style={{
                             font: "bold 16vmin Georgia, serif",
                             letterSpacing: ".1em",
+                            willChange: "transform, opacity",
                         }}
                     >
                         DOOM

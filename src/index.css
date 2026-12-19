@@ -17,3 +17,8 @@
     --font-sub-sp: "space grotesk", sans-serif;
     --font-sub: "jetbrains mono", sans-serif;
 }
+
+html {
+    -webkit-text-size-adjust: 100%;
+    text-size-adjust: 100%;
+}

@@ -5,6 +5,7 @@ import ScrollTrigger from "gsap/ScrollTrigger";
 import "./campaign.css";
 
 gsap.registerPlugin(useGSAP, ScrollTrigger);
+ScrollTrigger.config({ ignoreMobileResize: true });
 
 export function useReveal(intro = false) {
     const root = useRef(null);

@@ -29,7 +29,7 @@
 .dv-scene {
   display:flex;align-items:flex-end;
   min-height:100vh;min-height:100svh;
-  padding:10rem var(--pad) 8svh;
+  padding:max(10rem, calc(env(safe-area-inset-top, 0px) + 7rem)) max(var(--pad), env(safe-area-inset-right, 0px)) max(8svh, env(safe-area-inset-bottom, 0px)) max(var(--pad), env(safe-area-inset-left, 0px));
 }
 .dv-art,.dv-scene:before {
   position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2;
@@ -40,16 +40,21 @@
     linear-gradient(90deg,#02110bd9,transparent 78%);
 }
 .dv-mast {
-  position:absolute;top:4svh;left:var(--pad);
+  position:absolute;
+  top:max(4svh, env(safe-area-inset-top, 0px));
+  left:max(var(--pad), env(safe-area-inset-left, 0px));
+  right:max(var(--pad), env(safe-area-inset-right, 0px));
   display:flex;align-items:center;gap:16px;
 }
+.dv-mast svg {flex-shrink:0}
 .dv-hero .dv-title {font-size:min(9.2vw,17svh)}
 .dv-link {
-  display:inline-flex;align-items:center;gap:2rem;
+  display:inline-flex;align-items:center;gap:clamp(1rem, 4vw, 2rem);
+  min-block-size:44px;max-width:100%;
   padding:14px 22px;border:1px solid var(--gold);text-decoration:none;
   transition:background .25s,color .25s;
 }
-.dv-link:is(:hover,:focus-visible) {background:var(--gold);color:#061510}
+.dv-link:is(:hover,:focus-visible,:active) {background:var(--gold);color:#061510}
 .dv-link span {font-size:18px;line-height:1}
 .dv-split {
   display:grid;grid-template-columns:1fr 1fr;
@@ -80,13 +85,16 @@
 .dv-land .dv-copy {justify-items:center}
 .dv-land .dv-title {font-size:14vw;text-transform:uppercase;letter-spacing:-.06em}
 @media(max-width:760px) {
+  .dv-scene {padding-top:max(7rem, calc(env(safe-area-inset-top, 0px) + 5.5rem))}
   .dv-split {grid-template-columns:1fr;min-height:0}
   .dv-split figure {order:0;height:58svh;min-height:20rem}
   .dv-split .dv-copy {padding:42px var(--pad) 64px}
-  .dv-split .dv-title {font-size:12vw}
-  .dv-hero .dv-title {font-size:15vw}
+  .dv-split .dv-title {font-size:clamp(2.25rem, 11.5vw, 4.75rem)}
+  .dv-hero .dv-title {font-size:clamp(2.75rem, 14.5vw, 6.25rem)}
   .dv-hero .dv-label {max-width:28em;letter-spacing:.14em}
   .dv-hero:before {background:linear-gradient(0deg,#020907 0%,#020907b8 33%,transparent 72%,#020907b0)}
   .dv-land .dv-art {object-position:70% center}
-  .dv-decree .dv-title {font-size:10vw}
+  .dv-land .dv-title {font-size:clamp(2.75rem, 14vw, 6rem)}
+  .dv-decree {padding:clamp(4rem, 10svh, 12svh) var(--pad)}
+  .dv-decree .dv-title {font-size:clamp(2rem, 10vw, 4.25rem)}
 }
