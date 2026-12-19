@@ -30,10 +30,10 @@ export function Footer() {
     return (
         <footer ref={cont} className="h-screen w-full relative bg-hero-bg">
             <div className="h-full w-full flex flex-col items-center justify-center gap-8">
-                <span className="font-hero text-9xl tracking-wider text-text-second font-bold">
+                <span className="font-hero text-5xl xl:text-9xl tracking-wider text-text-second font-bold">
                     <h1 className="slide-up">DOOM</h1>
                 </span>
-                <span className="font-body font-extralight text-4xl tracking-wide text-text-second flex gap-6">
+                <span className="font-body font-extralight text-2xl xl:text-4xl tracking-wide text-text-second flex gap-6">
                     <h1 className="slide-up">ORDER.</h1>
                     <h1 className="slide-up">POWER.</h1>
                     <h1 className="slide-up">PEACE.</h1>
